@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+data/memory/long_term/*
+data/memory/short_term/*
+!.gitkeep
+uv.lock

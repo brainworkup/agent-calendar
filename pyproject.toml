@@ -1,0 +1,16 @@
+[project]
+name = "cool-agent-1"
+version = "0.1.0"
+description = "Agentic coding project"
+requires-python = ">=3.12"
+dependencies = [
+    "openai",
+    "pydantic",
+    "pyyaml",
+    "rich",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+]

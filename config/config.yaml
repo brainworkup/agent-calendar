@@ -1,0 +1,16 @@
+project:
+  name: agentic_project
+  version: 0.1.0
+
+llm:
+  provider: openai
+  model: gpt-4o
+  temperature: 0.3
+
+memory:
+  long_term_store: data/memory/long_term/
+  short_term_store: data/memory/short_term/
+
+observability:
+  log_level: INFO
+  tracing_enabled: true
