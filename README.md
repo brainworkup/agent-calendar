@@ -9,6 +9,7 @@ cool-agent-1/
 ├── config/          # YAML configuration
 ├── data/            # Datasets, memory (long/short term), tool data
 ├── agents/          # Agent definitions and roles
+├── skills/          # LLM Prompts, Instructions, and Personas
 ├── tools/           # Tool definitions and API integrations
 ├── workflows/       # Orchestration and task planning
 ├── observability/   # Logging, tracing, metrics
