@@ -37,4 +37,4 @@ uv run python agents/base_agent.py
 # Run tests
 uv run pytest
 ```
-![alt text](SCR-20261104-ubro.jpeg)
+![alt text](assets/SCR-20261104-ubro.jpeg)
