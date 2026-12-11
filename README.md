@@ -1,4 +1,6 @@
-# cool-agent-1
+# Agent-Calendar
+
+schedules all visitts onthe calendar
 
 Agentic coding project scaffolded on 2026-11-05.
 
